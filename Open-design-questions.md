@@ -3,6 +3,7 @@
 * What is the data transfer protocol?
 * How will we handle a broken agent (e.g. disconnect, timeouts)?
 * How are agents discovered?
+* Do agents need an identifier?
 
 # Questions regarding the server
 * In what language will the server be programmed?
