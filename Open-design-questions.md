@@ -1,0 +1,14 @@
+# Questions regarding clients
+* Is a client a remote entity or a deployable unit?
+* What is the data transfer protocol?
+* How will we handle a broken client (e.g. disconnect, timeouts)?
+
+# Questions regarding the server
+* In what language will the server be programmed?
+
+# Questions regarding data types
+* How is the game represented?
+
+# Questions regarding game play
+* What to do with time limit?
+* Make the game role based?
