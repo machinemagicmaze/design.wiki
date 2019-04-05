@@ -1,5 +1,5 @@
 # Questions regarding clients
-* Is a client a remote entity or a deployable unit?
+* ~~Is a client a remote entity or a deployable unit?~~ 
 * What is the data transfer protocol?
 * How will we handle a broken client (e.g. disconnect, timeouts)?
 
