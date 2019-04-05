@@ -1,8 +1,8 @@
-# Questions regarding clients
-* ~~Is a client a remote entity or a deployable unit?~~ answered in [Client Protocol][client]
+# Questions regarding Agents
+* ~~Is an agent a remote entity or a deployable unit?~~ answered in [Agent Protocol][agent]
 * What is the data transfer protocol?
-* How will we handle a broken client (e.g. disconnect, timeouts)?
-* How are clients discovered?
+* How will we handle a broken agent (e.g. disconnect, timeouts)?
+* How are agents discovered?
 
 # Questions regarding the server
 * In what language will the server be programmed?
@@ -14,4 +14,4 @@
 * What to do with time limit?
 * Make the game role based?
 
-[client]: https://github.com/machinemagicmaze/design/wiki/Client-protocol
+[agent]: https://github.com/machinemagicmaze/design/wiki/Agent-protocol
