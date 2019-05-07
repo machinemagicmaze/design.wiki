@@ -2,7 +2,7 @@
 * ~~Is an agent a remote entity or a deployable unit?~~ answered in [Agent Protocol][agent]
 * What is the data transfer protocol?
 * How will we handle a broken agent (e.g. disconnect, timeouts)?
-* How are agents discovered?
+* ~~How are agents discovered?~~ answered in [Agent Protocol][agent]
 * Do agents need an identifier?
 
 # Questions regarding the server
